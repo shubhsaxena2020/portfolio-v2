@@ -26,6 +26,8 @@ html {
   --project-multi-ai-framework-foreground: #ffffff;
   --project-fbc-arena: #d65ab8;
   --project-fbc-arena-foreground: #0a0a0a;
+  --project-claude-obsidian: #7c3aed;
+  --project-claude-obsidian-foreground: #ffffff;
 }
 
 .dark {
@@ -44,6 +46,8 @@ html {
   --project-multi-ai-framework-foreground: #f4f4f5;
   --project-fbc-arena: #815476;
   --project-fbc-arena-foreground: #f4f4f5;
+  --project-claude-obsidian: #62449a;
+  --project-claude-obsidian-foreground: #f4f4f5;
 }
 
 .jungle {
@@ -62,6 +66,8 @@ html {
   --project-multi-ai-framework-foreground: #f5f1e6;
   --project-fbc-arena: #835f78;
   --project-fbc-arena-foreground: #f5f1e6;
+  --project-claude-obsidian: #685083;
+  --project-claude-obsidian-foreground: #f5f1e6;
 }
 
 @theme inline {
@@ -151,6 +157,16 @@ body {
 
   .text-animate .char {
     transform: translateY(0) !important;
+    transition: none !important;
+  }
+
+  [data-projects-heading-char] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  [data-project-hover-tint] {
     transition: none !important;
   }
 }

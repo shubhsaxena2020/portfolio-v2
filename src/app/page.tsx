@@ -9,6 +9,7 @@ import {
 } from "@/components/project-showcase";
 import { SkillsSection } from "@/components/skills-section";
 import { ContactSection } from "@/components/contact-section";
+import { SocialMarqueeSection } from "@/components/social-marquee-section";
 
 const caseStudies: ProjectCaseStudy[] = [
   {
@@ -98,6 +99,24 @@ const caseStudies: ProjectCaseStudy[] = [
       ["Status", "Live, in active refinement"],
     ],
   },
+  {
+    title:
+      "claude-code-save-to-obsidian — Clean, Redacted Session Archives",
+    tagline:
+      "A Claude Code skill and dependency-free Python script that converts JSONL session transcripts into clean, redacted Markdown notes for Obsidian.",
+    problem:
+      "Claude Code sessions are stored as JSONL transcripts that are difficult to read, search, and preserve as durable notes.",
+    process:
+      "The repository packages an installable Claude Code skill and a standalone Python 3 script. It reconstructs conversation turns, formats tool activity, writes YAML-safe frontmatter, and redacts common secret patterns before saving Markdown.",
+    outcome:
+      "An MIT-licensed export tool that can archive a Claude Code session as a readable Obsidian or Markdown note without additional Python dependencies.",
+    specs: [
+      ["Discipline", "Developer Tool, Knowledge Management"],
+      ["Tools", "Python, Claude Code Skills, Obsidian, Markdown"],
+      ["License", "MIT"],
+      ["Status", "Open-source"],
+    ],
+  },
 ];
 
 const projectIndustries: string[][] = [
@@ -106,6 +125,7 @@ const projectIndustries: string[][] = [
   ["AI", "DeveloperTools", "Analytics"],
   ["AI", "OpenSource", "Agents"],
   ["Fitness", "Web", "LocalBusiness"],
+  ["AI", "DeveloperTools", "Knowledge"],
 ];
 
 function getSpecValue(project: ProjectCaseStudy, label: string) {
@@ -297,6 +317,9 @@ export default function Home() {
           />
         </div>
       </section>
+
+      {/* Real social handles in an idle and scroll-responsive marquee */}
+      <SocialMarqueeSection />
 
       {/* Skills & Tech Stack */}
       <SkillsSection />
