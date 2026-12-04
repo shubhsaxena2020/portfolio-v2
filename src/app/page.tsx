@@ -90,10 +90,10 @@ const caseStudies: ProjectCaseStudy[] = [
     process:
       "Built as a complete landing page with a hero section, membership offer, coach credentials, seven training zones, real testimonials, address, and operating hours.",
     outcome:
-      "A live client website deployed at friendly-travesseiro-4b4121.netlify.app. The site is live and in active development.",
+      "A live client website deployed at fbc-client.vercel.app. The site is live and in active refinement.",
     specs: [
       ["Discipline", "Web Design, Client Project"],
-      ["Tools", "Web Technologies, Netlify"],
+      ["Tools", "Web Technologies, Vercel"],
       ["Client", "Fit Body Club Arena, Kanpur"],
       ["Coach", "IFBB Men's Physique Athlete"],
       ["Status", "Live, in active refinement"],

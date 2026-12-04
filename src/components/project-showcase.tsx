@@ -56,11 +56,11 @@ const projectEvidence: ProjectEvidence[] = [
     sourceHost: 'github.com/shubhsaxena2020/multi-ai-framework',
   },
   {
-    href: 'https://friendly-travesseiro-4b4121.netlify.app',
+    href: 'https://fbc-client.vercel.app',
     image: '/assets/projects/fbc-arena-live.png',
     alt: 'Live Fit Body Club Arena website showing its gym homepage hero',
     sourceLabel: 'View live site',
-    sourceHost: 'friendly-travesseiro-4b4121.netlify.app',
+    sourceHost: 'fbc-client.vercel.app',
   },
   {
     href: 'https://github.com/shubhsaxena2020/claude-code-save-to-obsidian',
