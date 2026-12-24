@@ -148,7 +148,7 @@ export function ProjectsHeader({
           ))}
           <span className="h-px min-w-3 flex-1 bg-border" />
           <span className="hidden font-mono text-[0.58rem] tracking-[0.16em] text-muted uppercase sm:inline">
-            05 verified builds
+            06 verified builds
           </span>
         </div>
       </motion.div>
@@ -185,7 +185,7 @@ export function ProjectsHeader({
             </span>
             Selected systems
             <span className="h-px min-w-4 flex-1 bg-border lg:max-w-14" />
-            <span>05 / 2026</span>
+            <span>06 / 2026</span>
           </motion.div>
 
           <motion.h2

@@ -26,7 +26,7 @@ const bigShoulders = Big_Shoulders({
 export const metadata: Metadata = {
   title: "Shubh Saxena — Engineering that ships",
   description:
-    "Engineering that ships—and holds up under real use. Local-first knowledge engines, computer vision pipelines, multi-agent orchestration, and live client deployments.",
+    "Engineering that ships—and holds up under real use. Local-first knowledge engines, computer vision pipelines, multi-agent orchestration, and client web work.",
 };
 
 export default function RootLayout({

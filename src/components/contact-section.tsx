@@ -214,8 +214,8 @@ export function ContactSection() {
             transition={{ duration: reducedMotion ? 0 : 0.4, delay: 0.18 }}
             className="mt-12 border-t border-border pt-6 font-mono text-[0.72rem] leading-relaxed tracking-wide text-muted"
           >
-            Currently beginning BCA-CSE at PSIT College of Higher Education,
-            Kanpur, with Cortex in active development.
+            Currently pursuing BCA-CSE at PSIT College of Higher Education,
+            Kanpur.
           </motion.p>
 
           {/* Corner accents */}
