@@ -28,6 +28,12 @@ html {
   --project-fbc-arena-foreground: #0a0a0a;
   --project-claude-obsidian: #7c3aed;
   --project-claude-obsidian-foreground: #ffffff;
+  /* brand colours, adjusted only where small text would fall under 4.5:1 */
+  --social-label-whatsapp: #1a8542;
+  --social-label-instagram: #d33c58;
+  --social-label-linkedin: #0a66c2;
+  --social-label-github: #74747a;
+  --social-label-x: #71717a;
 }
 
 .dark {
@@ -48,6 +54,12 @@ html {
   --project-fbc-arena-foreground: #f4f4f5;
   --project-claude-obsidian: #62449a;
   --project-claude-obsidian-foreground: #f4f4f5;
+  /* brand colours, adjusted only where small text would fall under 4.5:1 */
+  --social-label-whatsapp: #25d366;
+  --social-label-instagram: #e4405f;
+  --social-label-linkedin: #2f7dca;
+  --social-label-github: #8b8b93;
+  --social-label-x: #7a7a83;
 }
 
 .jungle {
@@ -68,6 +80,12 @@ html {
   --project-fbc-arena-foreground: #f5f1e6;
   --project-claude-obsidian: #685083;
   --project-claude-obsidian-foreground: #f5f1e6;
+  /* brand colours, adjusted only where small text would fall under 4.5:1 */
+  --social-label-whatsapp: #25d366;
+  --social-label-instagram: #e6556f;
+  --social-label-linkedin: #498ccc;
+  --social-label-github: #8b8b93;
+  --social-label-x: #89888d;
 }
 
 @theme inline {

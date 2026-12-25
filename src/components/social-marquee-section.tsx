@@ -150,7 +150,6 @@ function SocialCard({ link, duplicate }: { link: SocialLink; duplicate: boolean 
       target="_blank"
       rel="noreferrer"
       tabIndex={duplicate ? -1 : undefined}
-      aria-label={`Open ${link.platform}: ${link.handle}`}
       className={cn(
         'group/card relative flex w-[min(19rem,calc(100vw-4rem))] shrink-0 flex-col overflow-hidden rounded-[1.25rem] border border-border bg-background/90 p-5 shadow-[0_22px_55px_-42px_var(--foreground)] backdrop-blur-sm',
         'transition-[border-color,transform,box-shadow] duration-300 motion-reduce:transition-none',
@@ -190,7 +189,7 @@ function SocialCard({ link, duplicate }: { link: SocialLink; duplicate: boolean 
       </span>
 
       <span className="mt-6 flex items-center gap-3 border-t border-border pt-3 font-mono text-[0.58rem] tracking-[0.15em] uppercase">
-        <span style={{ color: link.color }}>{link.platform}</span>
+        <span style={{ color: `var(--social-label-${link.platform.toLowerCase()})` }}>{link.platform}</span>
         <span className="h-px flex-1 bg-border" />
         <span className="text-muted">Open link</span>
       </span>

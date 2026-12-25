@@ -86,7 +86,6 @@ export function SiteHeader({ themeSwitcherSlot }: SiteHeaderProps) {
       >
         <Link
           href="/"
-          aria-label="Shubh Saxena, home"
           className="group flex min-w-0 items-center gap-2.5 rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
           onClick={() => setMobileOpen(false)}
         >
@@ -101,6 +100,7 @@ export function SiteHeader({ themeSwitcherSlot }: SiteHeaderProps) {
               Build · Ship · Evolve
             </span>
           </span>
+          <span className="sr-only">, home</span>
         </Link>
 
         <div className="ml-auto hidden items-center gap-2 sm:flex">

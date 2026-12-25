@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { HeroAboutSection } from "@/components/hero-about-section";
 import { OrbitingCircles } from "@/components/ui/orbiting-circles";
@@ -11,6 +12,10 @@ import { SkillsSection } from "@/components/skills-section";
 import { ContactSection } from "@/components/contact-section";
 import { SocialMarqueeSection } from "@/components/social-marquee-section";
 
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 const caseStudies: ProjectCaseStudy[] = [
   {
     title: "Cortex — Local Knowledge, Connected",
@@ -21,12 +26,12 @@ const caseStudies: ProjectCaseStudy[] = [
     process:
       "Cortex is built with Electron, React, TypeScript, and SQLite. Embeddings power semantic search, full-text indexing handles direct retrieval, and the memory graph automatically links related information.",
     outcome:
-      "A functional desktop knowledge system with semantic search, full-text retrieval, a navigable memory graph, and 264 passing tests.",
+      "A functional desktop knowledge system with semantic search, full-text retrieval, a navigable memory graph, and more than 400 passing tests.",
     specs: [
       ["Discipline", "Desktop Application, Information Retrieval"],
       ["Tools", "Electron, React, TypeScript, SQLite, Embeddings"],
-      ["Tests", "264 passing"],
-      ["Status", "In development"],
+      ["Tests", "400+ passing"],
+      ["Status", "v0.5.0 released"],
     ],
   },
   {
@@ -34,7 +39,7 @@ const caseStudies: ProjectCaseStudy[] = [
     tagline:
       "A browser-based pipeline that converts furniture photographs into textured, interactive 3D models.",
     problem:
-      "Convert a standard furniture photograph into a model that can be rotated and inspected in the browser, with texture and material detail preserved in the output.",
+      "Convert a set of furniture photographs into a model that can be rotated and inspected in the browser, with texture and material detail preserved in the output.",
     process:
       "The pipeline combines Python, FastAPI, and OpenCV for image and model processing. Three.js renders the result in the browser using PBR materials and multi-view texture transfer.",
     outcome:
@@ -47,20 +52,20 @@ const caseStudies: ProjectCaseStudy[] = [
     ],
   },
   {
-    title: "AI Tools Monitor — Live Usage Across Five AI Tools",
+    title: "AI Tools Monitor — Live Status Across Five AI Tools",
     tagline:
-      "A Windows tray application that tracks real usage across Claude Code, Codex, Hermes, OpenCode, and Antigravity.",
+      "A Windows tray application that shows live status and usage for Claude Code, Codex, Hermes, OpenCode, and Antigravity.",
     problem:
       "Usage was distributed across five AI CLI tools without a single live view of activity across the complete workflow.",
     process:
       "Built in C# as a Windows system tray application. The monitor tracks activity across all five tools while remaining available from the taskbar.",
     outcome:
-      "A live Windows utility that records actual usage across the complete AI toolset.",
+      "A Windows utility that shows live status for all five tools, with usage figures where a tool exposes them.",
     specs: [
       ["Discipline", "Desktop Utility, Usage Analytics"],
       ["Tools", "C#, Windows System Tray"],
       ["Monitors", "Claude Code, Codex, Hermes, OpenCode, Antigravity"],
-      ["Status", "Live Windows application"],
+      ["Status", "Working Windows application"],
     ],
   },
   {
@@ -90,13 +95,13 @@ const caseStudies: ProjectCaseStudy[] = [
     process:
       "Built as a complete landing page with a hero section, membership offer, coach credentials, seven training zones, real testimonials, address, and operating hours.",
     outcome:
-      "A live client website deployed at friendly-travesseiro-4b4121.netlify.app. The site is live and in active development.",
+      "A client website built for the gym. Its public launch is pending, so it is not linked here yet.",
     specs: [
       ["Discipline", "Web Design, Client Project"],
-      ["Tools", "Web Technologies, Netlify"],
+      ["Tools", "Web Technologies, Vercel"],
       ["Client", "Fit Body Club Arena, Kanpur"],
       ["Coach", "IFBB Men's Physique Athlete"],
-      ["Status", "Live, in active refinement"],
+      ["Status", "Built, public launch pending"],
     ],
   },
   {

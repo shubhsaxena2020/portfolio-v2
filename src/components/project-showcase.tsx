@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { ArrowUpRight, Code2, ExternalLink, GitBranch } from 'lucide-react';
+import { ArrowUpRight, Clock, Code2, GitBranch } from 'lucide-react';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 
@@ -19,11 +19,11 @@ export type ProjectCaseStudy = {
 };
 
 type ProjectEvidence = {
-  href: string;
+  href?: string;
   image: string;
   alt: string;
   sourceLabel: string;
-  sourceHost: string;
+  sourceHost?: string;
 };
 
 const projectEvidence: ProjectEvidence[] = [
@@ -56,11 +56,9 @@ const projectEvidence: ProjectEvidence[] = [
     sourceHost: 'github.com/shubhsaxena2020/multi-ai-framework',
   },
   {
-    href: 'https://friendly-travesseiro-4b4121.netlify.app',
     image: '/assets/projects/fbc-arena-live.png',
-    alt: 'Live Fit Body Club Arena website showing its gym homepage hero',
-    sourceLabel: 'View live site',
-    sourceHost: 'friendly-travesseiro-4b4121.netlify.app',
+    alt: 'Fit Body Club Arena website showing its gym homepage hero',
+    sourceLabel: 'Launch pending',
   },
   {
     href: 'https://github.com/shubhsaxena2020/claude-code-save-to-obsidian',
@@ -182,7 +180,7 @@ function ProjectRow({
   const projectName = getProjectName(project);
   const tags = getProjectTags(project, industries);
   const colorKey = projectColorKeys[index];
-  const SourceIcon = evidence.sourceLabel === 'View live site' ? ExternalLink : Code2;
+  const SourceIcon = evidence.href ? Code2 : Clock;
 
   return (
     <li>
@@ -191,9 +189,8 @@ function ProjectRow({
         data-project-row={index + 1}
         data-active={isActive ? 'true' : 'false'}
         href={evidence.href}
-        target="_blank"
-        rel="noreferrer"
-        aria-label={`${projectName}: ${evidence.sourceLabel}`}
+        target={evidence.href ? '_blank' : undefined}
+        rel={evidence.href ? 'noreferrer' : undefined}
         onMouseEnter={() => hasFinePointer && onHoverChange(true)}
         onMouseLeave={() => hasFinePointer && onHoverChange(false)}
         onFocus={onFocus}
@@ -238,18 +235,16 @@ function ProjectRow({
 
           <span className="ml-11 inline-flex w-fit items-center gap-2 rounded-full border border-current/40 px-3 py-2 font-mono text-[0.58rem] tracking-[0.1em] uppercase sm:ml-0 sm:px-3.5">
             {evidence.sourceLabel}
-            <ArrowUpRight
-              className={cn(
-                'size-3.5',
-                shouldReduceMotion ? 'transition-none' : 'transition-transform duration-200',
-                isActive && '-translate-y-0.5 translate-x-0.5',
-              )}
-            />
+            {evidence.href && (
+              <ArrowUpRight
+                className={cn(
+                  'size-3.5',
+                  shouldReduceMotion ? 'transition-none' : 'transition-transform duration-200',
+                  isActive && '-translate-y-0.5 translate-x-0.5',
+                )}
+              />
+            )}
           </span>
-        </span>
-
-        <span className="sr-only">
-          {project.tagline} Outcome: {project.outcome}
         </span>
 
         <p className="mt-4 text-sm leading-relaxed opacity-70 lg:hidden">
@@ -261,6 +256,10 @@ function ProjectRow({
         >
           <PreviewArtwork evidence={evidence} />
         </figure>
+
+        <span className="sr-only">
+          {project.tagline} Outcome: {project.outcome}
+        </span>
       </a>
     </li>
   );
@@ -495,7 +494,7 @@ export function ProjectShowcase({
             transition={{ duration: shouldReduceMotion ? 0 : 4.5, repeat: shouldReduceMotion ? 0 : Infinity, ease: 'linear' }}
           />
         </span>
-        <span>{projects.length} public projects</span>
+        <span>{projects.length} projects</span>
       </motion.div>
 
       <div className="relative">

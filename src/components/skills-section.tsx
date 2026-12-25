@@ -92,7 +92,7 @@ const skillCategories: SkillCategory[] = [
       },
       {
         name: 'FBC Arena',
-        description: 'Web technologies, Netlify deployment',
+        description: 'Web technologies, Vercel deployment',
         icon: <Globe className="size-4" />,
       },
     ],
