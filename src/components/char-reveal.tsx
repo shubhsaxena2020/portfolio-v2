@@ -104,9 +104,10 @@ export function CharReveal({
             paragraphRefs.current[paragraphIndex] = element;
           }}
           className="text-animate"
-          aria-label={paragraph}
           style={prefersReducedMotion ? { opacity: 1 } : undefined}
         >
+          {/* read as one string; the animated letters below are hidden from screen readers */}
+          <span className="sr-only">{paragraph}</span>
           {(paragraph.match(/\S+\s*/g) ?? []).map((word, wordIndex) => (
             <span
               key={`${paragraphIndex}-${wordIndex}`}
