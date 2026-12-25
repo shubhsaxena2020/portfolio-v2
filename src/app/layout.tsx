@@ -23,10 +23,23 @@ const bigShoulders = Big_Shoulders({
   adjustFontFallback: false,
 });
 
+const title = "Shubh Saxena — Engineering that ships";
+const description =
+  "Engineering that ships—and holds up under real use. Local-first knowledge engines, computer vision pipelines, multi-agent orchestration, and client web work.";
+
+// The share picture comes from app/opengraph-image.jpg.
 export const metadata: Metadata = {
-  title: "Shubh Saxena — Engineering that ships",
-  description:
-    "Engineering that ships—and holds up under real use. Local-first knowledge engines, computer vision pipelines, multi-agent orchestration, and client web work.",
+  metadataBase: new URL("https://shubhbuilds.com"),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Shubh Saxena",
+    title,
+    description,
+  },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function RootLayout({

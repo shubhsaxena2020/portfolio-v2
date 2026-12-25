@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { HeroAboutSection } from "@/components/hero-about-section";
 import { OrbitingCircles } from "@/components/ui/orbiting-circles";
@@ -10,6 +11,10 @@ import {
 import { SkillsSection } from "@/components/skills-section";
 import { ContactSection } from "@/components/contact-section";
 import { SocialMarqueeSection } from "@/components/social-marquee-section";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 const caseStudies: ProjectCaseStudy[] = [
   {
