@@ -190,7 +190,7 @@ function SocialCard({ link, duplicate }: { link: SocialLink; duplicate: boolean 
       </span>
 
       <span className="mt-6 flex items-center gap-3 border-t border-border pt-3 font-mono text-[0.58rem] tracking-[0.15em] uppercase">
-        <span style={{ color: link.color }}>{link.platform}</span>
+        <span style={{ color: `var(--social-label-${link.platform.toLowerCase()})` }}>{link.platform}</span>
         <span className="h-px flex-1 bg-border" />
         <span className="text-muted">Open link</span>
       </span>
