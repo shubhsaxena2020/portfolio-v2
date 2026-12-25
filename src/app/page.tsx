@@ -47,7 +47,7 @@ const caseStudies: ProjectCaseStudy[] = [
     ],
   },
   {
-    title: "AI Tools Monitor — Live Usage Across Five AI Tools",
+    title: "AI Tools Monitor — Live Status Across Five AI Tools",
     tagline:
       "A Windows tray application that shows live status and usage for Claude Code, Codex, Hermes, OpenCode, and Antigravity.",
     problem:
@@ -90,7 +90,7 @@ const caseStudies: ProjectCaseStudy[] = [
     process:
       "Built as a complete landing page with a hero section, membership offer, coach credentials, seven training zones, real testimonials, address, and operating hours.",
     outcome:
-      "A client website built for the gym. Its public launch is pending, so there is no live address yet.",
+      "A client website built for the gym. Its public launch is pending, so it is not linked here yet.",
     specs: [
       ["Discipline", "Web Design, Client Project"],
       ["Tools", "Web Technologies, Vercel"],
