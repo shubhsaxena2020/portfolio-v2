@@ -150,7 +150,6 @@ function SocialCard({ link, duplicate }: { link: SocialLink; duplicate: boolean 
       target="_blank"
       rel="noreferrer"
       tabIndex={duplicate ? -1 : undefined}
-      aria-label={`Open ${link.platform}: ${link.handle}`}
       className={cn(
         'group/card relative flex w-[min(19rem,calc(100vw-4rem))] shrink-0 flex-col overflow-hidden rounded-[1.25rem] border border-border bg-background/90 p-5 shadow-[0_22px_55px_-42px_var(--foreground)] backdrop-blur-sm',
         'transition-[border-color,transform,box-shadow] duration-300 motion-reduce:transition-none',

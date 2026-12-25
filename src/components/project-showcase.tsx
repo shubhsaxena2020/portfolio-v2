@@ -191,7 +191,6 @@ function ProjectRow({
         href={evidence.href}
         target={evidence.href ? '_blank' : undefined}
         rel={evidence.href ? 'noreferrer' : undefined}
-        aria-label={evidence.href ? `${projectName}: ${evidence.sourceLabel}` : undefined}
         onMouseEnter={() => hasFinePointer && onHoverChange(true)}
         onMouseLeave={() => hasFinePointer && onHoverChange(false)}
         onFocus={onFocus}
@@ -248,10 +247,6 @@ function ProjectRow({
           </span>
         </span>
 
-        <span className="sr-only">
-          {project.tagline} Outcome: {project.outcome}
-        </span>
-
         <p className="mt-4 text-sm leading-relaxed opacity-70 lg:hidden">
           {project.tagline}
         </p>
@@ -261,6 +256,10 @@ function ProjectRow({
         >
           <PreviewArtwork evidence={evidence} />
         </figure>
+
+        <span className="sr-only">
+          {project.tagline} Outcome: {project.outcome}
+        </span>
       </a>
     </li>
   );
